@@ -14,3 +14,9 @@ def config_backup(device):
 def establish_ssh_connection(device):
     connection = ConnectHandler(**device)
     return connection
+
+# running-config
+
+#Save config
+
+#git-backup
