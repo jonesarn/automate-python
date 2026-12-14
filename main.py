@@ -1,4 +1,4 @@
-from interface_status import interface_status
+
 from getpass import getpass # this will hide the password as you type it
 # 1. Enter the lab device's IP address, username, and device type.
 def get_device():
